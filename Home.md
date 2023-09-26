@@ -294,7 +294,7 @@
 
 
 # B.3 Elements Jets
-## B.3.1 Signature Hash Modes xxx
+## B.3.1 Signature Hash Modes
 
 * Ctx8:= (2<sup>8</sup>)<sup><64</sup> × (2<sup>64</sup> × 2<sup><256</sup>)
 
