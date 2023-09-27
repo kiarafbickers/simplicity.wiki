@@ -123,7 +123,7 @@
 
 ### B.1.3.4 Jets for SHA-1 (RESERVED)
 
-### B.1.4 Jets for elliptic curve functions
+## B.1.4 Jets for elliptic curve functions
 
 ### B.1.4.1 Jets for secp256k1
 
