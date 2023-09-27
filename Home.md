@@ -4,7 +4,6 @@
 
 **TODO**: define bit<sub>n,m</sub>: 2<sup>n</sup> → 2
 
-
 * :no_entry_sign:  - N/A or Not Needed
 * :white_circle: - In Progress
 * :heavy_check_mark: - Done
@@ -183,8 +182,8 @@
 | secp256k1-fe-is-odd | FE | 2 | Yes |
 | secp256k1-fe-is-quad | FE | 2 | Yes |
 
-
 ## B.1.5 Jets for digital signatures
+
 ### B.1.5.1 Jets for secp256k1 based digital signatures
 
 * Pubkey := 2<sup>256</sup>
@@ -200,8 +199,8 @@
 | ssecp256k1-Pubkey-unpack-neg | Pubkey | S(GE) | No  | Yes |
 | secp256k1-ecdsa | No Info? | No Info? | No  | Yes |
 
-
 ## B.1.6 Jets for Simplicity
+
 ### B.1.6.1 Jets for tagged hash IVs
 
 | Jet | Inputs / Arguments | Outputs / Returns | Supported |
@@ -222,7 +221,6 @@
 | signature-tag | 1 | 2<sup>256</sup> | Yes |
 | sighash-tag |  |  | Yes |
 
-
 ## B.1.7 Jets for Bitcoin (without primitives)
 
 | Jet | Inputs / Arguments | Outputs / Returns | Supported |
@@ -230,8 +228,8 @@
 | parse-lock | 2<sup>32</sup> | 2<sup>32</sup> + 2<sup>32</sup> | Yes |
 | parse-sequence | 2<sup>32</sup> | S(2<sup>16</sup> + 2<sup>16</sup>) | Yes |
 
-
 # B.2 Bitcoin Jets
+
 ## B.2.1 Signature Hash Modes
 
 | Jet | Inputs / Arguments | Outputs / Returns | Supported |
@@ -239,7 +237,6 @@
 | sighash-all | 1 | 2<sup>256</sup> | Yes |
 | sighash-single | 1 | 2<sup>256</sup> (anyone can pay) | Yes |
 | sighash-outputs | Index × 2<sup>32</sup> | 2<sup>32</sup> (anyone can pay) | Yes |
-
 
 ## B.2.2 Time Locks
 
@@ -259,7 +256,6 @@
 | tx-distance-lock | 1 | Distance | Yes |
 | tx-duration-lock | 1 | Duration | Yes |
 | is-final | Height | 1 | Yes |
-
 
 ## B.2.3 Transaction
 
@@ -292,8 +288,8 @@
 | tapbranch | 2<sup>8</sup> | S(2<sup>256</sup>) | Yes |
 | version | 1 | 2<sup>32</sup> | Yes |
 
-
 # B.3 Elements Jets
+
 ## B.3.1 Signature Hash Modes
 
 * Ctx8:= (2<sup>8</sup>)<sup><64</sup> × (2<sup>64</sup> × 2<sup><256</sup>)
@@ -333,7 +329,6 @@
 | build-tapleaf-simplicity | 2<sup>256</sup> | 2<sup>256</sup> | Yes |
 | build-tapbranch | 2<sup>256</sup> | 2<sup>256</sup> | Yes |
 
-
 ## B.3.2 Time Locks
 
 * Height := 2<sup>32</sup>
@@ -353,7 +348,6 @@
 | tx-lock-duration | 1 | Duration | Yes |
 | tx-is-final | Height | 1 | 2 |
 
-
 ## B.3.3 Issuance
 
 | Jet | Inputs / Arguments | Outputs / Returns | Supported |
@@ -366,7 +360,6 @@
 | calculate-asset | 2<sup>256</sup> | ExplicitAsset | Yes |
 | calculate-explicit-token | 2<sup>256</sup> | ExplicitAsset | Yes |
 | calculate-confidential-token | 2<sup>256</sup> | ExplicitAsset | Yes |
-
 
 ## B.3.4 Transaction
 
@@ -422,6 +415,5 @@
 | version | 1 | 2<sup>32</sup> | Yes |
 | genesis-block-hash | 1 | 2<sup>256</sup> | Yes |
 
-
 Other Jets:
-TODO
+* TODO
