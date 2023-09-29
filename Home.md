@@ -379,7 +379,7 @@
 | output-null-datum | 2<sup>32</sup> × 2<sup>32</sup> | S(S(2<sup>2</sup> × 2<sup>256</sup> + (2 + 2<sup>4</sup>))) | Yes |
 | output-surjection-proof| 2<sup>32</sup> | 2<sup>256</sup> | Yes |
 | output-range-proof | 2<sup>32</sup> | S(2<sup>256</sup>) | Yes |
-| total-fee | Index | ExplicitAsset | ExplicitAsset |
+| total-fee | Index | ExplicitAsset | Yes |
 | current-pegin | 1 | S(2) | S(2<sup>256</sup>) |
 | current-prev-outpoint | 1 | Outpoint | Yes |
 | current-asset | 1 | Asset(1) | Yes |
